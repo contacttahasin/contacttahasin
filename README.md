@@ -67,7 +67,7 @@ const tahasin = {
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/profile-3d-contrib/profile-custom-red.svg" alt="3D contribution graph"/>
+<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/profile-3d-contrib/profile-custom-red.svg?v=3" alt="3D contribution graph"/>
 
 </div>
 
@@ -78,6 +78,7 @@ const tahasin = {
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=contacttahasin&show_icons=true&theme=github_dark&hide_border=true&bg_color=0a0a0a&title_color=ff2d2d&icon_color=ff2d2d&text_color=ffffff&border_color=b30000"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=contacttahasin&layout=compact&theme=github_dark&hide_border=true&bg_color=0a0a0a&title_color=ff2d2d"/>
 <br>
 <img src="https://streak-stats.demolab.com/?user=contacttahasin&theme=github-dark&hide_border=true&background=0a0a0a&ring=ff2d2d&fire=ff2d2d&currStreakLabel=ff2d2d"/>
 <br>
