@@ -29,12 +29,12 @@ jobs:
           s = open(f).read()
           m = {}
           def r(x):
-              c = x.group(1).lower()
+              c = x.group(2).lower()
               if c in keep:
                   return x.group(0)
               m.setdefault(c, reds[len(m) % len(reds)])
-              return 'fill="' + m[c] + '"'
-          s = re.sub(r'fill="(#[0-9a-fA-F]{6})"', r, s)
+              return x.group(1) + m[c]
+          s = re.sub(r'(fill="|fill: )(#[0-9a-fA-F]{6})', r, s)
           open(f, 'w').write(s)
           PY
       - name: Commit & Push
