@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1a0000,50:7a0000,100:ff1a1a&stroke=ff4d4d&strokeWidth=2&height=180&section=header&text=Tahasin%20Islam%20Arnob&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20CSE%20Student%20%C2%B7%20Khulna%2C%20Bangladesh&descSize=16&descAlignY=66"/>
+<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/banner.svg?v=cmwzblthk" alt="Tahasin Islam Arnob"/>
 
 <br>
 
