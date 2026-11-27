@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-custom-red.svg",
+  "backgroundColor": "#0a0a0a",
+  "foregroundColor": "#ffffff",
+  "strongColor": "#ff2d2d",
+  "weakColor": "#888888",
+  "radarColor": "#ff2d2d",
+  "growingAnimation": true,
+  "contribColors": [
+    "#1a1a1a",
+    "#5c0000",
+    "#990000",
+    "#d41a1a",
+    "#ff3333"
+  ]
+}
