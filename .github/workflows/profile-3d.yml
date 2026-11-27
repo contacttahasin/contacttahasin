@@ -19,6 +19,24 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: ./settings-red.json
+      - name: Recolor language pie to red
+        run: |
+          python3 - <<'PY'
+          import re
+          f = 'profile-3d-contrib/profile-custom-red.svg'
+          keep = {'#0a0a0a', '#888888', '#ff2d2d', '#ffffff'}
+          reds = ['#ff3333', '#b30000', '#7a0000', '#d41a1a', '#990000', '#5c0000', '#ff6666', '#cc0000']
+          s = open(f).read()
+          m = {}
+          def r(x):
+              c = x.group(1).lower()
+              if c in keep:
+                  return x.group(0)
+              m.setdefault(c, reds[len(m) % len(reds)])
+              return 'fill="' + m[c] + '"'
+          s = re.sub(r'fill="(#[0-9a-fA-F]{6})"', r, s)
+          open(f, 'w').write(s)
+          PY
       - name: Commit & Push
         run: |
           git config user.name github-actions
