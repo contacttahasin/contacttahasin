@@ -9,8 +9,10 @@
 <br>
 
 <a href="https://tahasin-kappa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
-<a href="mailto:contacttahasin@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
+<a href="mailto:contact.tahasin@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
 <a href="https://twitter.com/Tahasin012"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
+<a href="https://www.facebook.com/tahasin.islam.arnob0"><img src="https://img.shields.io/badge/Facebook-0a0a0a?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
+<a href="https://www.instagram.com/tahasin.islam.arnob0"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
 <img src="https://komarev.com/ghpvc/?username=contacttahasin&label=Profile%20views&color=b30000&style=for-the-badge"/>
 
 </div>
@@ -37,13 +39,25 @@ const tahasin = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,express,postgres,supabase,python&perline=10"/>
+<img src="https://img.shields.io/badge/Next.js-1a0000?style=for-the-badge&logo=nextdotjs&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/React-1a0000?style=for-the-badge&logo=react&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/TypeScript-1a0000?style=for-the-badge&logo=typescript&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/JavaScript-1a0000?style=for-the-badge&logo=javascript&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Tailwind-1a0000?style=for-the-badge&logo=tailwindcss&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Node.js-1a0000?style=for-the-badge&logo=nodedotjs&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Express-1a0000?style=for-the-badge&logo=express&logoColor=ff2d2d"/>
 <br>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,vscode,html,css,npm&perline=8"/>
+<img src="https://img.shields.io/badge/PostgreSQL-1a0000?style=for-the-badge&logo=postgresql&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Supabase-1a0000?style=for-the-badge&logo=supabase&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Python-1a0000?style=for-the-badge&logo=python&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Git-1a0000?style=for-the-badge&logo=git&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/GitHub-1a0000?style=for-the-badge&logo=github&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Vercel-1a0000?style=for-the-badge&logo=vercel&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Figma-1a0000?style=for-the-badge&logo=figma&logoColor=ff2d2d"/>
 <br><br>
-<img src="https://img.shields.io/badge/GSAP-0a0a0a?style=for-the-badge&logo=greensock&logoColor=88CE02"/>
-<img src="https://img.shields.io/badge/Framer_Motion-0a0a0a?style=for-the-badge&logo=framer&logoColor=white"/>
-<img src="https://img.shields.io/badge/Shadcn_UI-0a0a0a?style=for-the-badge&logo=shadcnui&logoColor=white"/>
+<img src="https://img.shields.io/badge/GSAP-0a0a0a?style=for-the-badge&logo=greensock&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Framer_Motion-0a0a0a?style=for-the-badge&logo=framer&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/Shadcn_UI-0a0a0a?style=for-the-badge&logo=shadcnui&logoColor=ff2d2d"/>
 
 </div>
 
@@ -104,7 +118,7 @@ const tahasin = {
 
 Open to collaboration and freelance work.
 
-<a href="mailto:contacttahasin@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-b30000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:contact.tahasin@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-b30000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://tahasin-kappa.vercel.app/"><img src="https://img.shields.io/badge/View%20my%20work-b30000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 <br><br>
