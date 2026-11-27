@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/banner.svg?v=cmwzblthk" alt="Tahasin Islam Arnob"/>
+<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/270c2d81b080d373fd9e1828d44656ef32b9ab0f/banner.svg" alt="Tahasin Islam Arnob"/>
 
 <br>
 
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/persona-card.svg?v=rmwzbhzon" alt="Persona card"/>
+<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/270c2d81b080d373fd9e1828d44656ef32b9ab0f/persona-card.svg" alt="Persona card"/>
 
 </div>
 
