@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1a0000,50:7a0000,100:ff1a1a&stroke=ff4d4d&strokeWidth=2&height=240&section=header&text=Tahasin%20Islam%20Arnob&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20CSE%20Student%20%C2%B7%20Khulna%2C%20Bangladesh&descSize=18&descAlignY=62"/>
-
-<a href="https://github.com/contacttahasin">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF2D2D&center=true&vCenter=true&width=780&height=50&lines=Building+modern+web+apps+%F0%9F%9A%80;React+%2B+Next.js+%2B+Node.js;Motion-driven+UI+with+GSAP+%26+Framer+Motion;CSE+%40+Northern+University+Bangladesh;Open+to+collaboration+%26+freelance"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1a0000,50:7a0000,100:ff1a1a&stroke=ff4d4d&strokeWidth=2&height=180&section=header&text=Tahasin%20Islam%20Arnob&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20CSE%20Student%20%C2%B7%20Khulna%2C%20Bangladesh&descSize=16&descAlignY=66"/>
 
 <br>
 
