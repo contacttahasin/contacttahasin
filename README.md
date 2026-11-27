@@ -19,6 +19,14 @@
 
 <br>
 
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/persona-card.svg?v=1" alt="Persona card"/>
+
+</div>
+
+<br>
+
 ## 👨‍💻 About me
 
 ```js
