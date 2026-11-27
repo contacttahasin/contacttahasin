@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1a0000,50:7a0000,100:ff1a1a&stroke=ff4d4d&strokeWidth=2&height=180&section=header&text=Tahasin%20Islam%20Arnob&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20CSE%20Student%20%C2%B7%20Khulna%2C%20Bangladesh&descSize=16&descAlignY=66"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:1a0000,50:7a0000,100:ff1a1a&stroke=ff4d4d&strokeWidth=1&height=150&section=header&text=Tahasin%20Islam%20Arnob&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20CSE%20Student%20%C2%B7%20Khulna%2C%20Bangladesh&descSize=17&descAlignY=64"/>
 
 <br>
 
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/persona-card.svg?v=2" alt="Persona card"/>
+<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/main/persona-card.svg?v=robot2" alt="Persona card"/>
 
 </div>
 
