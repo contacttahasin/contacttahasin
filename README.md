@@ -54,6 +54,7 @@
 <img src="https://img.shields.io/badge/PostgreSQL-1a0000?style=for-the-badge&logo=postgresql&logoColor=ff2d2d"/>
 <img src="https://img.shields.io/badge/Supabase-1a0000?style=for-the-badge&logo=supabase&logoColor=ff2d2d"/>
 <img src="https://img.shields.io/badge/Python-1a0000?style=for-the-badge&logo=python&logoColor=ff2d2d"/>
+<img src="https://img.shields.io/badge/C++-1a0000?style=for-the-badge&logo=cplusplus&logoColor=ff2d2d"/>
 <img src="https://img.shields.io/badge/Git-1a0000?style=for-the-badge&logo=git&logoColor=ff2d2d"/>
 <img src="https://img.shields.io/badge/GitHub-1a0000?style=for-the-badge&logo=github&logoColor=ff2d2d"/>
 <img src="https://img.shields.io/badge/Vercel-1a0000?style=for-the-badge&logo=vercel&logoColor=ff2d2d"/>
