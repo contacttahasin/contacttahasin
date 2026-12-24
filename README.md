@@ -34,6 +34,8 @@
 <div align="center">
 
 <img width="100%" src="./about-me.svg" alt="About me: Tahasin Islam Arnob, Full-Stack Developer. CSE at Northern University Bangladesh, based in Khulna, Bangladesh. Stack: Next.js, React, TypeScript, Node.js, PostgreSQL. Currently learning system design and AI-powered features. Looking for collaboration, freelance work and real-world projects."/>
+<br>
+<sub>Original art via <a href="https://www.pinterest.com/pin/617837642703944314/">the_honored1 on Pinterest</a> · red edit by me</sub>
 
 </div>
 
