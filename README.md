@@ -5,6 +5,7 @@
 <a href="https://twitter.com/Tahasin012"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
 <a href="https://www.facebook.com/tahasin.islam.arnob0"><img src="https://img.shields.io/badge/Facebook-0a0a0a?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
 <a href="https://www.instagram.com/tahasin.islam.arnob0"><img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
+<a href="https://www.linkedin.com/in/tahasin-islam-arnob-21206a450/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTIgOC41aDQuNFYyMkgyek00LjIgMmEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNOSA4LjVoNC4ydjEuOWMuNy0xLjIgMi4xLTIuMiA0LjItMi4yIDQuMiAwIDUgMi43IDUgNi4zVjIySDE4di02LjcwMGMwLTEuNzAwIDAtMy42MDAtMi4yMDAtMy42MDBzLTIuNTAwIDEuNzAwLTIuNTAwIDMuNTAwVjIySDl6Ii8%2BPC9zdmc%2B&logoColor=white&labelColor=0a0a0a&color=b30000" alt="LinkedIn"/></a>
 <img src="https://komarev.com/ghpvc/?username=contacttahasin&label=Profile%20views&color=b30000&style=for-the-badge"/>
 
 </div>
