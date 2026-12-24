@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/270c2d81b080d373fd9e1828d44656ef32b9ab0f/persona-card.svg" alt="Persona card"/>
+<img width="100%" src="./dev-card.svg" alt="Dev setup card: animated computer, tech stack and GitHub stats"/>
 
 </div>
 
