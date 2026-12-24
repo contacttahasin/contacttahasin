@@ -21,14 +21,6 @@
 
 <br>
 
-<div align="center">
-
-<img width="100%" src="./dev-card.svg" alt="Dev setup card: animated computer, tech stack and GitHub stats"/>
-
-</div>
-
-<br>
-
 ## 👨‍💻 About me
 
 <div align="center">
