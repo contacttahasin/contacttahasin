@@ -1,9 +1,5 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/270c2d81b080d373fd9e1828d44656ef32b9ab0f/banner.svg" alt="Tahasin Islam Arnob"/>
-
-<br>
-
 <a href="https://tahasin-kappa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
 <a href="mailto:contact.tahasin@gmail.com"><img src="https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
 <a href="https://twitter.com/Tahasin012"><img src="https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=white&labelColor=0a0a0a&color=b30000"/></a>
