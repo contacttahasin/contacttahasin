@@ -31,17 +31,11 @@
 
 ## 👨‍💻 About me
 
-```js
-const tahasin = {
-  name: "Tahasin Islam Arnob",
-  role: "Full-Stack Developer",
-  education: "CSE @ Northern University Bangladesh",
-  location: "Khulna, Bangladesh 🇧🇩",
-  stack: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
-  currentlyLearning: ["System design", "AI-powered features"],
-  lookingFor: "Collaboration, freelance work, real-world projects",
-};
-```
+<div align="center">
+
+<img width="100%" src="./about-me.svg" alt="About me: Tahasin Islam Arnob, Full-Stack Developer. CSE at Northern University Bangladesh, based in Khulna, Bangladesh. Stack: Next.js, React, TypeScript, Node.js, PostgreSQL. Currently learning system design and AI-powered features. Looking for collaboration, freelance work and real-world projects."/>
+
+</div>
 
 <br>
 
