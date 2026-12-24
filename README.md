@@ -17,6 +17,16 @@
 
 <div align="center">
 
+<img width="100%" src="./coding-banner.gif" alt="Hooded anime character with a live-typing code editor"/>
+<br>
+<sub>Original art via <a href="https://www.pinterest.com/pin/589127195045563860/">teuwieu. on Pinterest</a> · coding edit by me</sub>
+
+</div>
+
+<br>
+
+<div align="center">
+
 <img width="100%" src="https://raw.githubusercontent.com/contacttahasin/contacttahasin/270c2d81b080d373fd9e1828d44656ef32b9ab0f/persona-card.svg" alt="Persona card"/>
 
 </div>
@@ -86,46 +96,5 @@ const tahasin = {
 <img src="https://streak-stats.demolab.com/?user=contacttahasin&theme=github-dark&hide_border=true&background=0a0a0a&ring=ff2d2d&fire=ff2d2d&currStreakLabel=ff2d2d"/>
 <br>
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=contacttahasin&bg_color=0a0a0a&color=ff2d2d&line=b30000&point=ffffff&area=true&hide_border=true"/>
-
-</div>
-
-<br>
-
-## 🚀 Featured projects
-
-<div align="center">
-
-<a href="https://github.com/contacttahasin/EcoMart"><img src="https://github-readme-stats.vercel.app/api/pin/?username=contacttahasin&repo=EcoMart&theme=github_dark&hide_border=true&bg_color=0a0a0a&title_color=ff2d2d&icon_color=ff2d2d"/></a>
-<a href="https://github.com/contacttahasin/Demoportfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=contacttahasin&repo=Demoportfolio&theme=github_dark&hide_border=true&bg_color=0a0a0a&title_color=ff2d2d&icon_color=ff2d2d"/></a>
-<br>
-<a href="https://github.com/contacttahasin/python-camera-controler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=contacttahasin&repo=python-camera-controler&theme=github_dark&hide_border=true&bg_color=0a0a0a&title_color=ff2d2d&icon_color=ff2d2d"/></a>
-<a href="https://github.com/contacttahasin/TextAnimation-01"><img src="https://github-readme-stats.vercel.app/api/pin/?username=contacttahasin&repo=TextAnimation-01&theme=github_dark&hide_border=true&bg_color=0a0a0a&title_color=ff2d2d&icon_color=ff2d2d"/></a>
-
-</div>
-
-<br>
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=contacttahasin&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=10"/>
-
-</div>
-
-<br>
-
-## 🤝 Let's connect
-
-<div align="center">
-
-Open to collaboration and freelance work.
-
-<a href="mailto:contact.tahasin@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-b30000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://tahasin-kappa.vercel.app/"><img src="https://img.shields.io/badge/View%20my%20work-b30000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:ff1a1a,50:7a0000,100:1a0000&height=110&section=footer"/>
 
 </div>
